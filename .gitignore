@@ -1,0 +1,9 @@
+# web-starter (lherrmann-net) local ignores
+.vscode/
+coverage/
+.direnv/
+.env.local
+*.log
+node_modules/
+dist/
+.DS_Store
